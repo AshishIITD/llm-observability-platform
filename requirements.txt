@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+streamlit
+openai
+anthropic
+python-dotenv
+pydantic
+pandas
+plotly
+python-dateutil
