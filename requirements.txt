@@ -3,7 +3,7 @@ uvicorn
 sqlalchemy
 psycopg2-binary
 streamlit
-openai
+google-generativeai
 anthropic
 python-dotenv
 pydantic
