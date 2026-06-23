@@ -3,10 +3,9 @@ uvicorn
 sqlalchemy
 psycopg2-binary
 streamlit
-google-generativeai
-anthropic
 python-dotenv
 pydantic
 pandas
 plotly
 python-dateutil
+ollama

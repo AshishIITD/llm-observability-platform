@@ -15,8 +15,12 @@ from loguru import logger
 from models import Base, TraceRecord, TraceCreate, TraceOut, MetricsSummary
 from pricing import calculate_cost
 
-DB_URL = os.getenv("DATABASE_URL", "postgresql://postgres:password@localhost:5432/observability")
-engine = create_engine(DB_URL, pool_size=10, max_overflow=20)
+DB_URL = os.getenv("DATABASE_URL", "sqlite:///./observability.db")
+if "sqlite" in DB_URL:
+    engine = create_engine(DB_URL, connect_args={"check_same_thread": False})
+else:
+    engine = create_engine(DB_URL, pool_size=10, max_overflow=20)
+
 
 
 @asynccontextmanager
